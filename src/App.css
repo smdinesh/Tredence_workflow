@@ -1,0 +1,27 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 180px;
+  background: white;
+  border-right: 1px solid #ddd;
+  padding: 12px;
+}
+
+.canvas-wrapper {
+  flex: 1;
+  height: 100%;
+  background: #f1f5f9;
+}
+
+.node-panel {
+  width: 320px;
+  background:burlywood;
+  border-left: 1px solid #ddd;
+  padding: 12px;
+  overflow-y: auto;
+}

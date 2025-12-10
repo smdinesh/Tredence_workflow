@@ -1,0 +1,19 @@
+.sidebar {
+  width: 180px;
+  background: white;
+  border-right: 1px solid #ddd;
+  padding: 12px;
+}
+
+.draggable {
+  padding: 8px;
+  border: 1px dashed #666;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  background:paleturquoise;
+  cursor: grab;
+}
+
+.draggable:hover {
+  background:red;
+}
